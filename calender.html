@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Dates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Logo Splash Screen -->
+    <div id="logo-splash" class="logo-splash">
+        <div class="logo-container">
+            <div class="logo" id="main-logo">
+                <span class="logo-text">W</span>
+                <span class="logo-text">O</span>
+                <span class="logo-text">R</span>
+                <span class="logo-text">K</span>
+                
+                <div class="logo-spacer"></div>
+                <span class="logo-text">S</span>
+                <span class="logo-text">C</span>
+                <span class="logo-text">H</span>
+                <span class="logo-text">D</span>
+                <span class="logo-text">U</span>
+                <span class="logo-text">L</span>
+                <span class="logo-text">E</span>
+                
+            </div>
+            <div class="click-instruction">Click to continue</div>
+            <div class="sleep-message" id="sleep-message" style="display: none;">
+                Welcome back! Click to resume...
+            </div>
+        </div>
+    </div>
+
+    <!-- Sleep Timer Indicator -->
+    <div id="sleep-timer" class="sleep-timer">
+        <div class="timer-bar">
+            <div class="timer-progress" id="timer-progress"></div>
+        </div>
+    </div>
+
+    <!-- Main Calendar Interface (hidden initially) -->
+    <div id="calendar-interface" class="calendar-interface hidden">
+        <div class="floating-texts" id="floating-texts">
+            <!-- Floating text elements will be generated here -->
+        </div>
+
+        <div class="container">
+            <header>
+                <h1>Work Dates</h1>
+                <div class="search-container">
+                    <div class="month-display">
+                        <span id="current-month">November 2024</span>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="day-input" placeholder="Enter day (1-31)" min="1" max="31" />
+                        <button id="search-btn">Search</button>
+                    </div>
+                    <div class="month-nav">
+                        <button id="prev-month">&lt;</button>
+                        <button id="next-month">&gt;</button>
+                    </div>
+                </div>
+                <div class="examples">
+                    <small>Enter a day number between 1-31</small>
+                </div>
+            </header>
+
+            <div class="results" id="results">
+                <!-- Schedule results will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

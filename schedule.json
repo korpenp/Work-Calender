@@ -1,0 +1,174 @@
+{
+  "schedule": {
+    "2024-11-20": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" }
+    ],
+    "2024-11-21": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" }
+    ],
+    "2024-11-22": [
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-11-23": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" }
+    ],
+    "2024-11-24": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" }
+    ],
+    "2024-11-25": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-11-26": [
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-11-27": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-11-28": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-11-29": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-11-30": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-01": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" }
+    ],
+    "2024-12-02": [
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" },
+      { "group": "REINDEER CAMP", "time": "20:00 - 22:00" }
+    ],
+    "2024-12-03": [
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-04": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-05": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" },
+      { "group": "REINDEER CAMP", "time": "20:00 - 22:00" }
+    ],
+    "2024-12-06": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-07": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-08": [
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "REINDEER CAMP", "time": "20:00 - 22:00" }
+    ],
+    "2024-12-09": [
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-10": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-11": [
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" },
+      { "group": "REINDEER CAMP", "time": "20:00 - 22:00" }
+    ],
+    "2024-12-12": [
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-13": [
+      { "group": "Opiskelijat", "time": "8:15 - 9:15" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-14": [
+      { "group": "kilpis Adult", "time": "9:30 - 11:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" },
+      { "group": "REINDEER CAMP", "time": "20:00 - 22:00" }
+    ],
+    "2024-12-15": [
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" }
+    ],
+    "2024-12-16": [
+      { "group": "BRASSIT", "time": "10:30 - 12:30" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-17": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-18": [
+      { "group": "Jouluaatto-ohjelma", "time": "9:00 - 11:00" },
+      { "group": "Jouluaatto-ohjelma", "time": "11:00 - 13:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Jouluaatto-ohjelma", "time": "13:30 - 15:30" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-19": [
+      { "group": "KILPIS SANTA", "time": "9:00 - 16:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL / SINIKKA 12-PAX", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-20": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL / SINIKKA 12-PAX", "time": "11:00 - 13:00" }
+    ],
+    "2024-12-21": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-22": [
+      { "group": "Kilpis Safarit", "time": "9:00 - 11:00" },
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "12:30 - 15:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-23": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ],
+    "2024-12-24": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "CAHKAL", "time": "12:00 - 14:00" },
+      { "group": "CAHKAL", "time": "18:00 - 20:00" }
+    ],
+    "2024-12-25": [
+      { "group": "Ruokinta+Ajelu", "time": "12:00" },
+      { "group": "Kilpis Safarit", "time": "16:00 - 18:00" }
+    ]
+  }
+}
